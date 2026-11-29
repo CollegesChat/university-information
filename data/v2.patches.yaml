@@ -51,3 +51,8 @@
   nums: [307, 322, 333, 354, 408, 414]
   option: 既查寝又封寝
   keep_additional_text: true
+
+- type: void
+  questions: [11, 13, 17]
+  nums: [537]
+  status: skipped
